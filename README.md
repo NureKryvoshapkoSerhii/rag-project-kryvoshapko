@@ -70,15 +70,18 @@ rag-project-kryvoshapko/
 ├── config/
 │   └── settings.yaml        # параметри корпусу, чанкування, моделей і ретривера
 ├── docs/
-│   ├── architecture.mmd     # вихідний код архітектурної діаграми (Mermaid)
-│   ├── architecture.png     # контекстна архітектурна діаграма системи
-│   ├── lab2_corpus_stats.png # графіки статистики корпусу (ЛБ-2)
-│   └── lab3_recall_chart.png # графіки Recall@k та підбору параметрів (ЛБ-3)
+│   ├── architecture.mmd              # вихідний код архітектурної діаграми (Mermaid)
+│   ├── architecture.png              # контекстна архітектурна діаграма системи
+│   ├── lab2_corpus_stats.png         # графіки статистики корпусу (ЛБ-2)
+│   ├── lab3_recall_chart.png         # графіки Recall@k та підбору параметрів (ЛБ-3)
+│   └── lab4_retrieval_comparison.png # порівняння Dense, BM25 та Hybrid RRF (ЛБ-4)
 ├── reports/
 │   ├── lab-1/               # звіт до лабораторної роботи № 1 (PDF)
 │   ├── lab-2/               # data-card.md та звіт до ЛБ-2 (PDF)
-│   └── lab-3/               # report.md та звіт до ЛБ-3 (PDF)
+│   ├── lab-3/               # report.md та звіт до ЛБ-3 (PDF)
+│   └── lab-4/               # report.md та звіт до ЛБ-4 (PDF)
 ├── src/
+│   ├── cli.py               # єдиний end-to-end CLI-скрипт RAG-системи (ЛБ-4)
 │   ├── ingest/              # прийом, очищення та чанкування даних (ЛБ-2)
 │   ├── embeddings/          # векторизація та побудова індексу ChromaDB (ЛБ-3)
 │   ├── retrieval/           # щільний, BM25 та гібридний пошук RRF (ЛБ-4)
@@ -182,10 +185,36 @@ python -m unittest discover -s tests -v
 
 ---
 
+## Гібридний пошук, генерація через Ollama та CLI (ЛБ-4)
+
+Перед запуском генерації переконайтеся, що локальний сервер Ollama запущений (`ollama serve` або запущений застосунок Ollama) і модель `qwen2.5:3b` завантажена (`ollama pull qwen2.5:3b`).
+
+```powershell
+# Порівняння Dense (ChromaDB), BM25 та гібридного RRF (k=60) на 5 прикладах і 20 запитах eval-set
+python -m src.retrieval.hybrid --eval --compare
+
+# Повний end-to-end RAG-запит із відповіддю, цитатами [chunk_id] та перевіркою контракту
+python -m src.cli "How does TCP make sure network packets arrive in the right order?"
+
+# Вивід структурованої відповіді у форматі JSON або збереження у файл
+python -m src.cli "What is the Pentium F00F bug?" --json
+python -m src.cli "What is a hash table?" --compare --output result.json
+
+# Демонстраційний прогін на 6 запитах (5 по корпусу + 1 чесна відмова поза корпусом)
+python -m src.cli --demo --output data/processed/lab4_demo_outputs.json
+
+# Усі модульні та інтеграційні тести (ЛБ-2, ЛБ-3, ЛБ-4)
+python -m unittest discover -s tests -v
+```
+
+Результати ЛБ-4: гібридний пошук RRF (`k = 60`) підняв `Recall@5` із `95.0%` до **`100.0%`** (20/20) на `tests/eval-set.jsonl`, реалізовано генерацію через Ollama (`qwen2.5:3b`), контракт валідації цитат із повторною спробою (`retry`) та єдиний CLI `src/cli.py`.
+
+---
+
 ## Етапи виконання проєкту (теґи релізів)
 
 - `lab-1` – проєктування ПЗ: сценарій використання, вибір корпусу та стеку, архітектурна діаграма, ініціалізація репозиторію;
 - `lab-2` – збір, очищення, чанкування корпусу (`data/processed/chunks.jsonl`) та `reports/lab-2/data-card.md`;
 - `lab-3` – ембединги (`all-MiniLM-L6-v2`), векторний індекс ChromaDB, CLI-пошук, `tests/eval-set.jsonl`, вимірювання `Recall@5` / `Recall@10` та `reports/lab-3/report.md`;
-- `lab-4` – гібридний пошук (ChromaDB + BM25 + RRF), генерація через Ollama, контракт цитування та CLI (заплановано);
+- `lab-4` – щільний пошук, BM25, гібридне злиття RRF (`k=60`), генерація через Ollama (`qwen2.5:3b`), контракт цитування, end-to-end CLI (`src/cli.py`) та `reports/lab-4/report.md`;
 - `lab-5` – оцінювання, поведінкові й метаморфні тести, перевірка ін'єкцій промпта (заплановано).

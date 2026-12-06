@@ -1,1 +1,1 @@
-﻿"""CS-SimpleWiki RAG package module."""
+﻿"""Модулі пошуку: щільний (ChromaDB), розріджений (BM25) та гібридний RRF (ЛБ-4)."""

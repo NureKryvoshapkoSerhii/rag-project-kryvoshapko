@@ -1,0 +1,931 @@
+{
+  "eval_set_size": 20,
+  "rrf_k": 60,
+  "metrics": {
+    "dense": {
+      "hits_at_5": 19,
+      "hits_at_10": 20,
+      "recall_at_5": 0.95,
+      "recall_at_10": 1.0,
+      "doc_recall_at_5": 1.0,
+      "mrr_at_10": 0.8655,
+      "avg_latency_ms": 10.27,
+      "per_query": [
+        {
+          "query_id": "q01",
+          "title": "Python (programming language)",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_44678_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_44678_c000",
+          "top1_title": "Python (programming language)"
+        },
+        {
+          "query_id": "q02",
+          "title": "Compiler",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3742_c001",
+          "rank": 7,
+          "top1_chunk_id": "simplewiki_3742_c000",
+          "top1_title": "Compiler"
+        },
+        {
+          "query_id": "q03",
+          "title": "Interpreter (computing)",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_71502_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_71502_c000",
+          "top1_title": "Interpreter (computing)"
+        },
+        {
+          "query_id": "q04",
+          "title": "Transmission Control Protocol",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_151618_c000",
+          "rank": 3,
+          "top1_chunk_id": "simplewiki_151618_c001",
+          "top1_title": "Transmission Control Protocol"
+        },
+        {
+          "query_id": "q05",
+          "title": "User Datagram Protocol",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_152514_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_152514_c000",
+          "top1_title": "User Datagram Protocol"
+        },
+        {
+          "query_id": "q06",
+          "title": "Hash table",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_348971_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_348971_c000",
+          "top1_title": "Hash table"
+        },
+        {
+          "query_id": "q07",
+          "title": "Linux",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3620_c002",
+          "rank": 2,
+          "top1_chunk_id": "simplewiki_7508_c000",
+          "top1_title": "Linus Torvalds"
+        },
+        {
+          "query_id": "q08",
+          "title": "Database",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_39657_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_39657_c002",
+          "top1_title": "Database"
+        },
+        {
+          "query_id": "q09",
+          "title": "Machine code",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3925_c001",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_3925_c001",
+          "top1_title": "Machine code"
+        },
+        {
+          "query_id": "q10",
+          "title": "Pascal",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_33791_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_33791_c000",
+          "top1_title": "Pascal"
+        },
+        {
+          "query_id": "q11",
+          "title": "HTTP cookie",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_66923_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_66923_c000",
+          "top1_title": "HTTP cookie"
+        },
+        {
+          "query_id": "q12",
+          "title": "RSA algorithm",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_29060_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_29060_c000",
+          "top1_title": "RSA algorithm"
+        },
+        {
+          "query_id": "q13",
+          "title": "Euclidean algorithm",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_21987_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_21987_c000",
+          "top1_title": "Euclidean algorithm"
+        },
+        {
+          "query_id": "q14",
+          "title": "Pentium F00F bug",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_321105_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_321105_c000",
+          "top1_title": "Pentium F00F bug"
+        },
+        {
+          "query_id": "q15",
+          "title": "JavaScript",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_20871_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_20871_c002",
+          "top1_title": "JavaScript"
+        },
+        {
+          "query_id": "q16",
+          "title": "C++",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_7535_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_7535_c002",
+          "top1_title": "C++"
+        },
+        {
+          "query_id": "q17",
+          "title": "Domain Name System",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_164363_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_164363_c000",
+          "top1_title": "Domain Name System"
+        },
+        {
+          "query_id": "q18",
+          "title": "Unicode",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_64846_c002",
+          "rank": 3,
+          "top1_chunk_id": "simplewiki_64846_c003",
+          "top1_title": "Unicode"
+        },
+        {
+          "query_id": "q19",
+          "title": "IP address",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_2024_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_2024_c002",
+          "top1_title": "IP address"
+        },
+        {
+          "query_id": "q20",
+          "title": "Turing machine",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_29010_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_29010_c000",
+          "top1_title": "Turing machine"
+        }
+      ]
+    },
+    "bm25": {
+      "hits_at_5": 19,
+      "hits_at_10": 20,
+      "recall_at_5": 0.95,
+      "recall_at_10": 1.0,
+      "doc_recall_at_5": 1.0,
+      "mrr_at_10": 0.9056,
+      "avg_latency_ms": 9.44,
+      "per_query": [
+        {
+          "query_id": "q01",
+          "title": "Python (programming language)",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_44678_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_44678_c000",
+          "top1_title": "Python (programming language)"
+        },
+        {
+          "query_id": "q02",
+          "title": "Compiler",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3742_c001",
+          "rank": 9,
+          "top1_chunk_id": "simplewiki_3742_c000",
+          "top1_title": "Compiler"
+        },
+        {
+          "query_id": "q03",
+          "title": "Interpreter (computing)",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_71502_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_71502_c000",
+          "top1_title": "Interpreter (computing)"
+        },
+        {
+          "query_id": "q04",
+          "title": "Transmission Control Protocol",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_151618_c000",
+          "rank": 2,
+          "top1_chunk_id": "simplewiki_188224_c001",
+          "top1_title": "Packet (computing)"
+        },
+        {
+          "query_id": "q05",
+          "title": "User Datagram Protocol",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_152514_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_152514_c000",
+          "top1_title": "User Datagram Protocol"
+        },
+        {
+          "query_id": "q06",
+          "title": "Hash table",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_348971_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_348971_c000",
+          "top1_title": "Hash table"
+        },
+        {
+          "query_id": "q07",
+          "title": "Linux",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3620_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_3620_c002",
+          "top1_title": "Linux"
+        },
+        {
+          "query_id": "q08",
+          "title": "Database",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_39657_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_39657_c002",
+          "top1_title": "Database"
+        },
+        {
+          "query_id": "q09",
+          "title": "Machine code",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3925_c001",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_3925_c001",
+          "top1_title": "Machine code"
+        },
+        {
+          "query_id": "q10",
+          "title": "Pascal",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_33791_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_33791_c000",
+          "top1_title": "Pascal"
+        },
+        {
+          "query_id": "q11",
+          "title": "HTTP cookie",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_66923_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_66923_c000",
+          "top1_title": "HTTP cookie"
+        },
+        {
+          "query_id": "q12",
+          "title": "RSA algorithm",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_29060_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_29060_c000",
+          "top1_title": "RSA algorithm"
+        },
+        {
+          "query_id": "q13",
+          "title": "Euclidean algorithm",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_21987_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_21987_c000",
+          "top1_title": "Euclidean algorithm"
+        },
+        {
+          "query_id": "q14",
+          "title": "Pentium F00F bug",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_321105_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_321105_c000",
+          "top1_title": "Pentium F00F bug"
+        },
+        {
+          "query_id": "q15",
+          "title": "JavaScript",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_20871_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_20871_c002",
+          "top1_title": "JavaScript"
+        },
+        {
+          "query_id": "q16",
+          "title": "C++",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_7535_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_7535_c002",
+          "top1_title": "C++"
+        },
+        {
+          "query_id": "q17",
+          "title": "Domain Name System",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_164363_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_164363_c000",
+          "top1_title": "Domain Name System"
+        },
+        {
+          "query_id": "q18",
+          "title": "Unicode",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_64846_c002",
+          "rank": 2,
+          "top1_chunk_id": "simplewiki_64846_c003",
+          "top1_title": "Unicode"
+        },
+        {
+          "query_id": "q19",
+          "title": "IP address",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_2024_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_2024_c002",
+          "top1_title": "IP address"
+        },
+        {
+          "query_id": "q20",
+          "title": "Turing machine",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_29010_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_29010_c000",
+          "top1_title": "Turing machine"
+        }
+      ]
+    },
+    "hybrid_rrf": {
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "doc_recall_at_5": 1.0,
+      "mrr_at_10": 0.9042,
+      "avg_latency_ms": 19.71,
+      "per_query": [
+        {
+          "query_id": "q01",
+          "title": "Python (programming language)",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_44678_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_44678_c000",
+          "top1_title": "Python (programming language)"
+        },
+        {
+          "query_id": "q02",
+          "title": "Compiler",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3742_c001",
+          "rank": 4,
+          "top1_chunk_id": "simplewiki_3742_c000",
+          "top1_title": "Compiler"
+        },
+        {
+          "query_id": "q03",
+          "title": "Interpreter (computing)",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_71502_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_71502_c000",
+          "top1_title": "Interpreter (computing)"
+        },
+        {
+          "query_id": "q04",
+          "title": "Transmission Control Protocol",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_151618_c000",
+          "rank": 2,
+          "top1_chunk_id": "simplewiki_188224_c001",
+          "top1_title": "Packet (computing)"
+        },
+        {
+          "query_id": "q05",
+          "title": "User Datagram Protocol",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_152514_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_152514_c000",
+          "top1_title": "User Datagram Protocol"
+        },
+        {
+          "query_id": "q06",
+          "title": "Hash table",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_348971_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_348971_c000",
+          "top1_title": "Hash table"
+        },
+        {
+          "query_id": "q07",
+          "title": "Linux",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3620_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_3620_c002",
+          "top1_title": "Linux"
+        },
+        {
+          "query_id": "q08",
+          "title": "Database",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_39657_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_39657_c002",
+          "top1_title": "Database"
+        },
+        {
+          "query_id": "q09",
+          "title": "Machine code",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_3925_c001",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_3925_c001",
+          "top1_title": "Machine code"
+        },
+        {
+          "query_id": "q10",
+          "title": "Pascal",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_33791_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_33791_c000",
+          "top1_title": "Pascal"
+        },
+        {
+          "query_id": "q11",
+          "title": "HTTP cookie",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_66923_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_66923_c000",
+          "top1_title": "HTTP cookie"
+        },
+        {
+          "query_id": "q12",
+          "title": "RSA algorithm",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_29060_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_29060_c000",
+          "top1_title": "RSA algorithm"
+        },
+        {
+          "query_id": "q13",
+          "title": "Euclidean algorithm",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_21987_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_21987_c000",
+          "top1_title": "Euclidean algorithm"
+        },
+        {
+          "query_id": "q14",
+          "title": "Pentium F00F bug",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_321105_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_321105_c000",
+          "top1_title": "Pentium F00F bug"
+        },
+        {
+          "query_id": "q15",
+          "title": "JavaScript",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_20871_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_20871_c002",
+          "top1_title": "JavaScript"
+        },
+        {
+          "query_id": "q16",
+          "title": "C++",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_7535_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_7535_c002",
+          "top1_title": "C++"
+        },
+        {
+          "query_id": "q17",
+          "title": "Domain Name System",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_164363_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_164363_c000",
+          "top1_title": "Domain Name System"
+        },
+        {
+          "query_id": "q18",
+          "title": "Unicode",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_64846_c002",
+          "rank": 3,
+          "top1_chunk_id": "simplewiki_64846_c003",
+          "top1_title": "Unicode"
+        },
+        {
+          "query_id": "q19",
+          "title": "IP address",
+          "chunk_position": "interior",
+          "target_chunk_id": "simplewiki_2024_c002",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_2024_c002",
+          "top1_title": "IP address"
+        },
+        {
+          "query_id": "q20",
+          "title": "Turing machine",
+          "chunk_position": "lead",
+          "target_chunk_id": "simplewiki_29010_c000",
+          "rank": 1,
+          "top1_chunk_id": "simplewiki_29010_c000",
+          "top1_title": "Turing machine"
+        }
+      ]
+    }
+  },
+  "comparison_examples": [
+    {
+      "query": "Inside a compiler, what happens after source code is turned into tokens and before optimization?",
+      "note": "внутрішній чанк із точними термінами tokens/optimization",
+      "dense_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_3742_c000",
+          "title": "Compiler",
+          "score": 0.5278
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_3742_c002",
+          "title": "Compiler",
+          "score": 0.4961
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_3742_c003",
+          "title": "Compiler",
+          "score": 0.469
+        }
+      ],
+      "bm25_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_3742_c000",
+          "title": "Compiler",
+          "score": 34.642
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_3742_c002",
+          "title": "Compiler",
+          "score": 28.1508
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_44678_c000",
+          "title": "Python (programming language)",
+          "score": 26.2465
+        }
+      ],
+      "hybrid_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_3742_c000",
+          "title": "Compiler",
+          "rrf_score": 0.032787,
+          "dense_rank": 1,
+          "bm25_rank": 1
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_3742_c002",
+          "title": "Compiler",
+          "rrf_score": 0.032258,
+          "dense_rank": 2,
+          "bm25_rank": 2
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_90393_c000",
+          "title": "Source code",
+          "rrf_score": 0.030769,
+          "dense_rank": 5,
+          "bm25_rank": 5
+        }
+      ]
+    },
+    {
+      "query": "What is the Pentium F00F bug and instruction F00FC7C8?",
+      "note": "рідкісний точний код F00F / F00FC7C8 (сильна сторона BM25)",
+      "dense_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_321105_c000",
+          "title": "Pentium F00F bug",
+          "score": 0.7619
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_61917_c002",
+          "title": "Software bug",
+          "score": 0.4609
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_187863_c000",
+          "title": "Pentium",
+          "score": 0.4528
+        }
+      ],
+      "bm25_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_321105_c000",
+          "title": "Pentium F00F bug",
+          "score": 47.4071
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_61917_c002",
+          "title": "Software bug",
+          "score": 24.1524
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_139299_c006",
+          "title": "Instruction pipelining",
+          "score": 21.5688
+        }
+      ],
+      "hybrid_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_321105_c000",
+          "title": "Pentium F00F bug",
+          "rrf_score": 0.032787,
+          "dense_rank": 1,
+          "bm25_rank": 1
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_61917_c002",
+          "title": "Software bug",
+          "rrf_score": 0.032258,
+          "dense_rank": 2,
+          "bm25_rank": 2
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_187863_c000",
+          "title": "Pentium",
+          "rrf_score": 0.031498,
+          "dense_rank": 3,
+          "bm25_rank": 4
+        }
+      ]
+    },
+    {
+      "query": "What system works like the Internet's telephone book to turn names into numeric addresses?",
+      "note": "перефразований запит без абревіатури DNS (сильна сторона Dense)",
+      "dense_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_2024_c001",
+          "title": "IP address",
+          "score": 0.5526
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_164363_c000",
+          "title": "Domain Name System",
+          "score": 0.5144
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_99038_c001",
+          "title": "Character (computing)",
+          "score": 0.475
+        }
+      ],
+      "bm25_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_527018_c000",
+          "title": "Internet Assigned Numbers Authority",
+          "score": 27.9372
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_296240_c000",
+          "title": "Nmap",
+          "score": 22.3763
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_164363_c000",
+          "title": "Domain Name System",
+          "score": 22.1573
+        }
+      ],
+      "hybrid_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_527018_c000",
+          "title": "Internet Assigned Numbers Authority",
+          "rrf_score": 0.032018,
+          "dense_rank": 4,
+          "bm25_rank": 1
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_164363_c000",
+          "title": "Domain Name System",
+          "rrf_score": 0.032002,
+          "dense_rank": 2,
+          "bm25_rank": 3
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_2024_c001",
+          "title": "IP address",
+          "rrf_score": 0.031545,
+          "dense_rank": 1,
+          "bm25_rank": 6
+        }
+      ]
+    },
+    {
+      "query": "How do websites use small browser text files to keep shopping carts between visits?",
+      "note": "перефразований запит без слова cookie (сильна сторона Dense)",
+      "dense_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_912_c000",
+          "title": "Web browser",
+          "score": 0.5413
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_66923_c000",
+          "title": "HTTP cookie",
+          "score": 0.4928
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_101295_c000",
+          "title": "File format",
+          "score": 0.4768
+        }
+      ],
+      "bm25_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_66923_c000",
+          "title": "HTTP cookie",
+          "score": 24.8643
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_83391_c000",
+          "title": "K-Meleon",
+          "score": 18.3223
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_77566_c000",
+          "title": "Ajax (programming)",
+          "score": 16.5699
+        }
+      ],
+      "hybrid_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_66923_c000",
+          "title": "HTTP cookie",
+          "rrf_score": 0.032522,
+          "dense_rank": 2,
+          "bm25_rank": 1
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_101295_c000",
+          "title": "File format",
+          "rrf_score": 0.030579,
+          "dense_rank": 3,
+          "bm25_rank": 8
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_912_c000",
+          "title": "Web browser",
+          "rrf_score": 0.016393,
+          "dense_rank": 1,
+          "bm25_rank": null
+        }
+      ]
+    },
+    {
+      "query": "What three guarantees are described by Eric Brewer's CAP theorem in distributed databases?",
+      "note": "комбінація точної назви CAP/Brewer і семантики (синергія RRF)",
+      "dense_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_39657_c002",
+          "title": "Database",
+          "score": 0.6684
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_141778_c005",
+          "title": "Cloud computing",
+          "score": 0.3391
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_521306_c000",
+          "title": "NoSQL",
+          "score": 0.3381
+        }
+      ],
+      "bm25_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_39657_c002",
+          "title": "Database",
+          "score": 50.5666
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_39657_c001",
+          "title": "Database",
+          "score": 45.3485
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_305037_c000",
+          "title": "Structured program theorem",
+          "score": 22.8679
+        }
+      ],
+      "hybrid_top3": [
+        {
+          "rank": 1,
+          "chunk_id": "simplewiki_39657_c002",
+          "title": "Database",
+          "rrf_score": 0.032787,
+          "dense_rank": 1,
+          "bm25_rank": 1
+        },
+        {
+          "rank": 2,
+          "chunk_id": "simplewiki_39657_c001",
+          "title": "Database",
+          "rrf_score": 0.031514,
+          "dense_rank": 5,
+          "bm25_rank": 2
+        },
+        {
+          "rank": 3,
+          "chunk_id": "simplewiki_521306_c000",
+          "title": "NoSQL",
+          "rrf_score": 0.031498,
+          "dense_rank": 3,
+          "bm25_rank": 4
+        }
+      ]
+    }
+  ]
+}

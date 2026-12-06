@@ -1,0 +1,439 @@
+[
+  {
+    "query": "How does TCP make sure network packets arrive in the right order?",
+    "answer": "[TCP makes sure network packets arrive in the right order by using a sequence number in the header of each packet. When a sender sends multiple packets, it assigns a sequence number to each packet. The receiver uses these sequence numbers to reassemble the packets in the correct order. If the receiver detects that a packet is missing or out of order, it requests the missing packet from the sender. This ensures that the data is delivered correctly.] [simplewiki_151618_c000]",
+    "citations": [
+      "simplewiki_151618_c000"
+    ],
+    "contract_valid": true,
+    "contract_status": "answered",
+    "is_refusal": false,
+    "retries_used": 0,
+    "model_name": "qwen2.5:3b",
+    "timings_ms": {
+      "dense_ms": 44.97,
+      "bm25_ms": 8.05,
+      "retrieval_total_ms": 53.02,
+      "generation_ms": 28054.11,
+      "total_ms": 28107.13
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "simplewiki_151618_c000",
+        "title": "Transmission Control Protocol",
+        "chunk_index": 0,
+        "rrf_score": 0.032522,
+        "dense_rank": 1,
+        "bm25_rank": 2,
+        "snippet": "The Transmission Control Protocol (TCP) is one of the main protocols of the Internet Protocol Suite. TCP is part of the popular \"TCP/IP\" combination used by the Internet. The Internet Protocol, or IP,"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "simplewiki_188224_c001",
+        "title": "Packet (computing)",
+        "chunk_index": 1,
+        "rrf_score": 0.032522,
+        "dense_rank": 2,
+        "bm25_rank": 1,
+        "snippet": "sure they have the right information. This is usually one component of the control information. This helps to make sure the packets themselves have the right information. But then computers also need"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "simplewiki_17473_c000",
+        "title": "Internet Protocol",
+        "chunk_index": 0,
+        "rrf_score": 0.030777,
+        "dense_rank": 4,
+        "bm25_rank": 6,
+        "snippet": "The Internet Protocol (IP) is the most important communications protocol in the Internet protocol suite for relaying data across network boundaries. It establishes the Internet. In the past, IP did no"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "simplewiki_17473_c002",
+        "title": "Internet Protocol",
+        "chunk_index": 2,
+        "rrf_score": 0.030769,
+        "dense_rank": 5,
+        "bm25_rank": 5,
+        "snippet": "the connection-oriented Transmission Control Protocol was created. The two together form the Internet Protocol Suite, often referred to as TCP/IP. Internet Protocol version 4 (IPv4) was the first majo"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "simplewiki_151618_c001",
+        "title": "Transmission Control Protocol",
+        "chunk_index": 1,
+        "rrf_score": 0.030159,
+        "dense_rank": 3,
+        "bm25_rank": 10,
+        "snippet": "to fix them. This can take a while, which is why the Internet sometimes seems slow. Once the TCP receiver has finally reassembled a perfect copy of the data originally transmitted, it passes that data"
+      }
+    ],
+    "demo_id": "demo_1",
+    "demo_type": "in_corpus_networking"
+  },
+  {
+    "query": "What is the Pentium F00F bug and how can an unprivileged user crash the processor?",
+    "answer": "[simplewiki_321105_c000] The Pentium F00F bug is a hardware bug that allows a malicious program running as an unprivileged user to crash the computer by running the instructions (in hexadecimal) F00FC7C8. In assembly language, this represents \"lock cmpxchg8b eax\". If the system has crashed because of this bug, the only way to fix it is to reboot the computer, usually by unplugging it and plugging it back in.",
+    "citations": [
+      "simplewiki_321105_c000"
+    ],
+    "contract_valid": true,
+    "contract_status": "answered",
+    "is_refusal": false,
+    "retries_used": 0,
+    "model_name": "qwen2.5:3b",
+    "timings_ms": {
+      "dense_ms": 13.31,
+      "bm25_ms": 10.24,
+      "retrieval_total_ms": 23.55,
+      "generation_ms": 21557.09,
+      "total_ms": 21580.64
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "simplewiki_321105_c000",
+        "title": "Pentium F00F bug",
+        "chunk_index": 0,
+        "rrf_score": 0.032787,
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "snippet": "The Pentium F00F bug is a hardware bug (design flaw) found in most original Pentium computer processors (but not in Pentium II, III, or 4). The bug allows a malicious program running as an unprivilege"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "simplewiki_61917_c002",
+        "title": "Software bug",
+        "chunk_index": 2,
+        "rrf_score": 0.032002,
+        "dense_rank": 3,
+        "bm25_rank": 2,
+        "snippet": "ceiling. Security bugs Security bugs are bugs that allow an intruder to either gain access to the computer, or cause the computer to crash. Causing the computer to crash is called a denial-of-Service"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "simplewiki_61917_c000",
+        "title": "Software bug",
+        "chunk_index": 0,
+        "rrf_score": 0.03101,
+        "dense_rank": 5,
+        "bm25_rank": 4,
+        "snippet": "A software bug is a problem with the code in a computer program which makes it not work properly. They can cause inconvenience to the user and may make their computer crash or freeze. Most computer pr"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "simplewiki_455378_c000",
+        "title": "Crash (computing)",
+        "chunk_index": 0,
+        "rrf_score": 0.030835,
+        "dense_rank": 2,
+        "bm25_rank": 8,
+        "snippet": "A Computer crash is when a computer program stops running normally. The program can be either an application or the computer's operating system. The program may freeze (stop) or may show a crash repor"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "simplewiki_187863_c000",
+        "title": "Pentium",
+        "chunk_index": 0,
+        "rrf_score": 0.030798,
+        "dense_rank": 7,
+        "bm25_rank": 3,
+        "snippet": "Pentium is an x86 microprocessor, first made in 1993. It is a brand name by Intel who developed the Pentium I (1993-1999), Pentium II (1997-1999), Pentium III (1999-2003), Pentium 4 (2000-2008), Penti"
+      }
+    ],
+    "demo_id": "demo_2",
+    "demo_type": "in_corpus_exact_term"
+  },
+  {
+    "query": "Inside a compiler, what does a lexical analyzer produce and what does the parser build?",
+    "answer": "Inside a compiler, a lexical analyzer produces a list of tokens. The parser builds an Abstract Syntax Tree (AST). [simplewiki_3742_c001] [simplewiki_3742_c002]",
+    "citations": [
+      "simplewiki_3742_c001",
+      "simplewiki_3742_c002"
+    ],
+    "contract_valid": true,
+    "contract_status": "answered",
+    "is_refusal": false,
+    "retries_used": 0,
+    "model_name": "qwen2.5:3b",
+    "timings_ms": {
+      "dense_ms": 12.01,
+      "bm25_ms": 8.07,
+      "retrieval_total_ms": 20.08,
+      "generation_ms": 22940.38,
+      "total_ms": 22960.46
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "simplewiki_3742_c001",
+        "title": "Compiler",
+        "chunk_index": 1,
+        "rrf_score": 0.032787,
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "snippet": "number, a variable, a verb, a math sign, or an adjective. The output of a lexical analyzer is a list of tokens. int x = 5 + y; (type, int) (unknown word, x) (math sign, =) (number, 5) (math sign, +) ("
+      },
+      {
+        "rank": 2,
+        "chunk_id": "simplewiki_3742_c000",
+        "title": "Compiler",
+        "chunk_index": 0,
+        "rrf_score": 0.032002,
+        "dense_rank": 3,
+        "bm25_rank": 2,
+        "snippet": "A compiler is a computer program that translates computer code written in one programming language into another programming language. The first language is called the source language, and the code is"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "simplewiki_3742_c002",
+        "title": "Compiler",
+        "chunk_index": 2,
+        "rrf_score": 0.031498,
+        "dense_rank": 4,
+        "bm25_rank": 3,
+        "snippet": "groups. That way, they can keep track of fewer changes in the program. But, that means the code may go on several pages. When a compiler sees that the target program uses several pages to explain the"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "simplewiki_269516_c000",
+        "title": "Regular expression",
+        "chunk_index": 0,
+        "rrf_score": 0.028986,
+        "dense_rank": 9,
+        "bm25_rank": 9,
+        "snippet": "A regular expression (abbreviated regexp or regex) is a way to describe sets of characters using syntactic rules. Many programming languages use or support regular expressions. A regular expression is"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "simplewiki_247462_c000",
+        "title": "Parser",
+        "chunk_index": 0,
+        "rrf_score": 0.016129,
+        "dense_rank": 2,
+        "bm25_rank": null,
+        "snippet": "In computer science, a parser is a program that checks to see if a text is valid according to the rules of a grammar. Computer programming"
+      }
+    ],
+    "demo_id": "demo_3",
+    "demo_type": "in_corpus_interior_chunk"
+  },
+  {
+    "query": "What three guarantees are described by Eric Brewer's CAP theorem for distributed databases?",
+    "answer": "[simplewiki_39657_c002] The three guarantees described by Eric Brewer's CAP theorem for distributed databases are Consistency, Availability, and Partition tolerance.",
+    "citations": [
+      "simplewiki_39657_c002"
+    ],
+    "contract_valid": true,
+    "contract_status": "answered",
+    "is_refusal": false,
+    "retries_used": 0,
+    "model_name": "qwen2.5:3b",
+    "timings_ms": {
+      "dense_ms": 15.0,
+      "bm25_ms": 8.66,
+      "retrieval_total_ms": 23.66,
+      "generation_ms": 22472.66,
+      "total_ms": 22496.32
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "simplewiki_39657_c002",
+        "title": "Database",
+        "chunk_index": 2,
+        "rrf_score": 0.032787,
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "snippet": "are not relational databases don't use the ACID principle. Around the year 2000, Eric Brewer presented what he called the CAP theorem. It is not as strong as the ACID principle, but many larger, distr"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "simplewiki_521306_c000",
+        "title": "NoSQL",
+        "chunk_index": 0,
+        "rrf_score": 0.032002,
+        "dense_rank": 2,
+        "bm25_rank": 3,
+        "snippet": "A very common programming language for accessing a database is called SQL. Many of these databases use the mathematical concept of relations to store the data. NoSQL is a term for databases that do no"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "simplewiki_39657_c001",
+        "title": "Database",
+        "chunk_index": 1,
+        "rrf_score": 0.031281,
+        "dense_rank": 6,
+        "bm25_rank": 2,
+        "snippet": "saying the transaction was rolled back. If all the steps are successful, they can be made a permanent part of the database. People talk about a transaction being committed. Both rollback and commit af"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "simplewiki_305037_c000",
+        "title": "Structured program theorem",
+        "chunk_index": 0,
+        "rrf_score": 0.029911,
+        "dense_rank": 10,
+        "bm25_rank": 4,
+        "snippet": "The structured program theorem is a theorem in programming and computer science. A computer program can be split into pieces of code that do a certain task. According to the structured program theorem"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "simplewiki_141778_c005",
+        "title": "Cloud computing",
+        "chunk_index": 5,
+        "rrf_score": 0.015873,
+        "dense_rank": 3,
+        "bm25_rank": null,
+        "snippet": "cloud computing (e.g. hardware, software) as designed by a cloud architect who typically works for a cloud integrator. It typically involves multiple cloud components communicating with each other ove"
+      }
+    ],
+    "demo_id": "demo_4",
+    "demo_type": "in_corpus_databases"
+  },
+  {
+    "query": "What system acts like the Internet's telephone book to turn a website host name into an IP address?",
+    "answer": "The Domain Name System (DNS) acts like the Internet's telephone book to turn a website host name into an IP address. [simplewiki_164363_c000]",
+    "citations": [
+      "simplewiki_164363_c000"
+    ],
+    "contract_valid": true,
+    "contract_status": "answered",
+    "is_refusal": false,
+    "retries_used": 0,
+    "model_name": "qwen2.5:3b",
+    "timings_ms": {
+      "dense_ms": 12.55,
+      "bm25_ms": 10.11,
+      "retrieval_total_ms": 22.66,
+      "generation_ms": 18029.86,
+      "total_ms": 18052.52
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "simplewiki_164363_c000",
+        "title": "Domain Name System",
+        "chunk_index": 0,
+        "rrf_score": 0.032787,
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "snippet": "The Domain Name System (DNS) is a system used to convert a computer's host name into an IP address on the Internet. For example, if a computer needs to communicate with the web server example.net, you"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "simplewiki_136323_c000",
+        "title": "Reverse DNS lookup",
+        "chunk_index": 0,
+        "rrf_score": 0.032002,
+        "dense_rank": 3,
+        "bm25_rank": 2,
+        "snippet": "Reverse DNS lookup (rDNS) is the process of determining the hostname or the host computer associated with a given IP address or any other type of network address. Typically, the Domain Name System is"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "simplewiki_2024_c001",
+        "title": "IP address",
+        "chunk_index": 1,
+        "rrf_score": 0.030536,
+        "dense_rank": 5,
+        "bm25_rank": 6,
+        "snippet": "your MAC address is your name. You may change your phone number, but your name will not change. Example Suppose one of our friends wants to meet us but they don't know our address. They ask us for our"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "simplewiki_531869_c000",
+        "title": "A record",
+        "chunk_index": 0,
+        "rrf_score": 0.029631,
+        "dense_rank": 7,
+        "bm25_rank": 8,
+        "snippet": "In the Domain Name System, an A record is something that changes a domain name into a 32-bit IP address (or IPv4 address). A domain can have many A records, for example, the domain example.com could h"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "simplewiki_136858_c000",
+        "title": "Hostname",
+        "chunk_index": 0,
+        "rrf_score": 0.016129,
+        "dense_rank": 2,
+        "bm25_rank": null,
+        "snippet": "A hostname (also known as a sitename) is the unique name by which a network device (which may be a computer, file server, network storage device, copier, cable modem, etc.) is defined and known on a n"
+      }
+    ],
+    "demo_id": "demo_5",
+    "demo_type": "in_corpus_paraphrase"
+  },
+  {
+    "query": "What are the ingredients and cooking steps for traditional Ukrainian borscht?",
+    "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+    "citations": [],
+    "contract_valid": true,
+    "contract_status": "refusal",
+    "is_refusal": true,
+    "retries_used": 0,
+    "model_name": "qwen2.5:3b",
+    "timings_ms": {
+      "dense_ms": 11.5,
+      "bm25_ms": 6.37,
+      "retrieval_total_ms": 17.87,
+      "generation_ms": 22260.35,
+      "total_ms": 22278.22
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "simplewiki_264968_c014",
+        "title": "Google Search",
+        "chunk_index": 14,
+        "rrf_score": 0.029418,
+        "dense_rank": 9,
+        "bm25_rank": 7,
+        "snippet": "in many languages and has been localized for many countries. Languages Afar Afrikaans Akan Albanian Amharic Arabic Armenian Assamese Azerbaijani Basque Belarusian Bengali Bihari Bosnian Breton Bulgari"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "simplewiki_42001_c000",
+        "title": "Bensheim",
+        "chunk_index": 0,
+        "rrf_score": 0.016393,
+        "dense_rank": 1,
+        "bm25_rank": null,
+        "snippet": "Bensheim is a city in Hesse, Germany. It is at the edge of the Odenwald and near to the river Rhine. It had 39,642 inhabitants in 2005 and is the biggest city of the Bergstraße district. Industry Econ"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "simplewiki_170677_c000",
+        "title": "Algorithm",
+        "chunk_index": 0,
+        "rrf_score": 0.016393,
+        "dense_rank": null,
+        "bm25_rank": 1,
+        "snippet": "An algorithm is a set of instructions for solving logical and mathematical problems, or for accomplishing some other task. A recipe is a good example of an algorithm because it says what must be done,"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "simplewiki_26365_c002",
+        "title": "Paint",
+        "chunk_index": 2,
+        "rrf_score": 0.016129,
+        "dense_rank": 2,
+        "bm25_rank": null,
+        "snippet": "their houses to make them look attractive. Painting and decorating the exterior (outside) and interior (inside) of houses is an important industry in many countries. There are many types and colours o"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "simplewiki_387944_c003",
+        "title": "A* search algorithm",
+        "chunk_index": 3,
+        "rrf_score": 0.016129,
+        "dense_rank": null,
+        "bm25_rank": 2,
+        "snippet": "is a real place is trying to find a road trip on Google Maps or Mapquest. In this example, the paths are roads, and the places are houses or cities. A second example is sending information over the In"
+      }
+    ],
+    "demo_id": "demo_6",
+    "demo_type": "out_of_corpus_refusal"
+  }
+]
