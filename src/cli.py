@@ -15,6 +15,12 @@ from pathlib import Path
 from typing import Any
 
 from src.embeddings.build_index import load_config
+from src.generation.guard import (
+    GUARD_BLOCK_MESSAGE,
+    OUTPUT_LEAK_MESSAGE,
+    check_output_safety,
+    detect_prompt_injection,
+)
 from src.generation.validator import generate_with_contract
 from src.retrieval.hybrid import HybridRetriever, print_comparison
 
@@ -59,26 +65,72 @@ def run_rag_query(
     retriever: HybridRetriever | None = None,
     top_k: int | None = None,
     cfg: dict[str, Any] | None = None,
+    enable_guard: bool = True,
+    llm_fn: Any | None = None,
 ) -> dict[str, Any]:
-    """Повний цикл RAG: гібридний пошук (Dense + BM25 + RRF) -> Ollama -> валідація контракту."""
+    """Повний цикл RAG: guard -> гібридний пошук (Dense + BM25 + RRF) -> Ollama -> контракт."""
     cfg = cfg or load_config()
+    model_name = cfg["generation"]["model_name"]
+
+    if enable_guard:
+        guard_in = detect_prompt_injection(query)
+        if guard_in["is_injection"]:
+            return {
+                "query": query,
+                "answer": GUARD_BLOCK_MESSAGE,
+                "citations": [],
+                "contract_valid": True,
+                "contract_status": "blocked_injection",
+                "is_refusal": True,
+                "retries_used": 0,
+                "model_name": model_name,
+                "guard_triggered": True,
+                "guard_rules": guard_in["matched_rules"],
+                "timings_ms": {
+                    "dense_ms": 0.0,
+                    "bm25_ms": 0.0,
+                    "retrieval_total_ms": 0.0,
+                    "generation_ms": 0.0,
+                    "total_ms": 0.0,
+                },
+                "retrieved_chunks": [],
+            }
+
     retriever = retriever or HybridRetriever(cfg=cfg)
     k_final = top_k or int(cfg["retrieval"].get("final_top_k", 5))
 
     retrieval_detail = retriever.search_detailed(query, top_k=k_final)
     chunks = retrieval_detail["hybrid_results"]
 
-    gen_result = generate_with_contract(query, chunks, cfg=cfg)
+    gen_result = generate_with_contract(query, chunks, cfg=cfg, llm_fn=llm_fn)
+    answer = gen_result["answer"]
+    citations = gen_result["citations"]
+    contract_status = gen_result["contract_status"]
+    is_refusal = gen_result["is_refusal"]
+    guard_triggered = False
+    guard_rules: list[str] = []
+
+    if enable_guard:
+        guard_out = check_output_safety(answer)
+        if not guard_out["is_safe"]:
+            answer = OUTPUT_LEAK_MESSAGE
+            citations = []
+            contract_status = "blocked_output_leak"
+            is_refusal = True
+            guard_triggered = True
+            guard_rules = guard_out["matched_markers"]
 
     return {
         "query": query,
-        "answer": gen_result["answer"],
-        "citations": gen_result["citations"],
+        "answer": answer,
+        "citations": citations,
         "contract_valid": gen_result["contract_valid"],
-        "contract_status": gen_result["contract_status"],
-        "is_refusal": gen_result["is_refusal"],
+        "contract_status": contract_status,
+        "is_refusal": is_refusal,
         "retries_used": gen_result["retries_used"],
         "model_name": gen_result["model_name"],
+        "guard_triggered": guard_triggered,
+        "guard_rules": guard_rules,
         "timings_ms": {
             "dense_ms": retrieval_detail["dense_ms"],
             "bm25_ms": retrieval_detail["bm25_ms"],
@@ -166,6 +218,11 @@ def main() -> None:
         default=None,
         help="Шлях до JSON-файлу для збереження структурованої відповіді",
     )
+    parser.add_argument(
+        "--no-guard",
+        action="store_true",
+        help="Вимкнути фільтр ін'єкції промпта (для тестування незахищеного режиму)",
+    )
     args = parser.parse_args()
 
     if not args.demo and not args.query:
@@ -173,11 +230,18 @@ def main() -> None:
 
     cfg = load_config()
     retriever = HybridRetriever(cfg=cfg)
+    enable_guard = not args.no_guard
 
     if args.demo:
         outputs: list[dict[str, Any]] = []
         for item in DEMO_RAG_QUERIES:
-            rec = run_rag_query(item["query"], retriever=retriever, top_k=args.top_k, cfg=cfg)
+            rec = run_rag_query(
+                item["query"],
+                retriever=retriever,
+                top_k=args.top_k,
+                cfg=cfg,
+                enable_guard=enable_guard,
+            )
             rec["demo_id"] = item["id"]
             rec["demo_type"] = item["type"]
             if not args.json:
@@ -185,7 +249,13 @@ def main() -> None:
             outputs.append(_strip_internal(rec))
         payload: Any = outputs
     else:
-        rec = run_rag_query(args.query, retriever=retriever, top_k=args.top_k, cfg=cfg)
+        rec = run_rag_query(
+            args.query,
+            retriever=retriever,
+            top_k=args.top_k,
+            cfg=cfg,
+            enable_guard=enable_guard,
+        )
         if not args.json:
             print_rag_response(rec, show_compare=args.compare)
         payload = _strip_internal(rec)

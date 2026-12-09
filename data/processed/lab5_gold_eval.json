@@ -1,0 +1,1203 @@
+{
+  "summary": {
+    "total_queries": 32,
+    "factual_count": 20,
+    "multi_chunk_count": 7,
+    "negative_count": 5,
+    "retrieval_only": false,
+    "retriever_recall_at_5": 1.0,
+    "retriever_recall_at_5_hits": 27,
+    "factual_recall_at_5": 1.0,
+    "multi_chunk_recall_at_5_any": 1.0,
+    "multi_chunk_recall_at_5_all": 0.5714,
+    "multi_chunk_all_hits": 4,
+    "valid_citations_rate_positive": 0.7778,
+    "valid_citations_positive_count": 21,
+    "contract_valid_rate_all": 0.9375,
+    "contract_valid_all_count": 30,
+    "cited_relevant_rate": 0.7778,
+    "negative_refusal_rate": 1.0,
+    "negative_refusal_count": 5,
+    "positive_false_refusals": 4,
+    "total_retries_used": 8,
+    "fallback_count": 2,
+    "avg_keyword_coverage": 0.7284,
+    "avg_retrieval_ms": 28.8,
+    "avg_generation_s": 26.33,
+    "avg_total_s": 26.36
+  },
+  "results": [
+    {
+      "query_id": "g01",
+      "category": "factual",
+      "query": "Who created the Python programming language and why does it run slower than compiled languages like C?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_44678_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_44678_c000",
+        "simplewiki_239777_c000",
+        "simplewiki_44678_c001",
+        "simplewiki_7628_c001",
+        "simplewiki_7628_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "[simplewiki_44678_c000] Guido van Rossum created the Python programming language. Python runs slower than compiled languages like C because it is interpreted, meaning it is not turned into machine code ahead of time, unlike compiled languages. Instead, the interpreter runs Python code as the program is running, which is slower but allows for quicker changes and testing.",
+      "citations": [
+        "simplewiki_44678_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 0.6667,
+      "timings_ms": {
+        "dense_ms": 73.0,
+        "bm25_ms": 9.77,
+        "retrieval_total_ms": 82.77,
+        "generation_ms": 30003.33,
+        "total_ms": 30086.1
+      }
+    },
+    {
+      "query_id": "g02",
+      "category": "factual",
+      "query": "Inside a compiler, what happens after source code is turned into tokens and before optimization?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_3742_c001"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_3742_c000",
+        "simplewiki_3742_c002",
+        "simplewiki_90393_c000",
+        "simplewiki_3742_c001",
+        "simplewiki_3742_c003"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "After source code is turned into tokens, the next step before optimization is parsing. The parser reads in the output of the lexical analyzer and verifies the syntax of the language, generating errors and warnings for any syntactically incorrect or type error input programs. [simplewiki_3742_c001]",
+      "citations": [
+        "simplewiki_3742_c001"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 13.25,
+        "bm25_ms": 9.33,
+        "retrieval_total_ms": 22.58,
+        "generation_ms": 22655.73,
+        "total_ms": 22678.31
+      }
+    },
+    {
+      "query_id": "g03",
+      "category": "factual",
+      "query": "How does an interpreter run a high-level program line by line when an error happens?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_71502_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_71502_c000",
+        "simplewiki_239777_c000",
+        "simplewiki_560430_c001",
+        "simplewiki_3742_c002",
+        "simplewiki_402867_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "[simplewiki_71502_c000] In computer science, an interpreter is a computer program that performs commands written in a computer programming language. Function The interpreter is a language processor which converts a high-level programming language like JavaScript into machine language by converting and executing it line-by-line. If there is any error in any line, it reports it at the same time and program execution cannot resume until the error is rectified.",
+      "citations": [
+        "simplewiki_71502_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 12.18,
+        "bm25_ms": 8.49,
+        "retrieval_total_ms": 20.67,
+        "generation_ms": 30969.12,
+        "total_ms": 30989.79
+      }
+    },
+    {
+      "query_id": "g04",
+      "category": "factual",
+      "query": "How does TCP make sure network packets arrive in the right order without missing data?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_151618_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_188224_c001",
+        "simplewiki_151618_c000",
+        "simplewiki_17473_c000",
+        "simplewiki_17473_c003",
+        "simplewiki_188224_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "[TCP] makes sure network packets arrive in the right order without missing data by ensuring a reliable connection. It checks packets for errors and requests a \"re-transmission\" if it detects one. This way, TCP guarantees that all data is delivered correctly, even if packets get lost or out of order during transmission. [simplewiki_151618_c000]",
+      "citations": [
+        "simplewiki_151618_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 16.28,
+        "bm25_ms": 9.78,
+        "retrieval_total_ms": 26.06,
+        "generation_ms": 23975.25,
+        "total_ms": 24001.31
+      }
+    },
+    {
+      "query_id": "g05",
+      "category": "factual",
+      "query": "How does UDP send datagrams without setting up a channel, and how are port ranges divided?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_152514_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_152514_c000",
+        "simplewiki_17473_c001",
+        "simplewiki_157944_c000",
+        "simplewiki_316702_c003",
+        "simplewiki_188224_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "UDP sends datagrams without setting up a channel by using a connectionless protocol. In the context of [simplewiki_152514_c000], it is mentioned that \"UDP is a connectionless protocol, meaning that the circuit to the receiver (destination host) does not need to be set up before transmission (by the source host).\" This allows UDP to send datagrams directly without the need for a connection.\n\nPort ranges are divided into three categories: well-known ports, registered ports, and temporary ports. In [simplewiki_152514_c000], it states that \"Ports 1 through 1023 (hexadecimal 0x3FF) are named 'well-known' ports and on Unix-like operating systems, binding to one of these ports requires superuser (root) access.\" This indicates the range for well-known ports. For registered ports, it specifies \"Ports 1024 through 49,151 (0xBFFF) are registered ports.\" Lastly, for temporary ports, it mentions \"Ports 49,152 through 65,535 (0xFFFF) are used as temporary ports usually by clients when communicating to servers.\"",
+      "citations": [
+        "simplewiki_152514_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 13.77,
+        "bm25_ms": 8.85,
+        "retrieval_total_ms": 22.62,
+        "generation_ms": 34078.59,
+        "total_ms": 34101.21
+      }
+    },
+    {
+      "query_id": "g06",
+      "category": "factual",
+      "query": "How does a hash table use keys and array buckets to retrieve stored values at constant speed?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_348971_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_348971_c000",
+        "simplewiki_29438_c000",
+        "simplewiki_51975_c005",
+        "simplewiki_138079_c001",
+        "simplewiki_51975_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "Unable to provide a verified answer: the model response did not satisfy the citation contract after retry. Please inspect the retrieved chunks directly.",
+      "citations": [
+        "simplewiki_348971_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": false,
+      "contract_status": "fallback_uncertain",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 0.0,
+      "timings_ms": {
+        "dense_ms": 12.3,
+        "bm25_ms": 8.82,
+        "retrieval_total_ms": 21.12,
+        "generation_ms": 35519.42,
+        "total_ms": 35540.54
+      }
+    },
+    {
+      "query_id": "g07",
+      "category": "factual",
+      "query": "What did Linus Torvalds originally name his university OS kernel before it was renamed and licensed under GPL?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_3620_c002"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_3620_c002",
+        "simplewiki_7508_c000",
+        "simplewiki_3620_c006",
+        "simplewiki_120765_c001",
+        "simplewiki_3620_c003"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "Linus Torvalds originally named his university OS kernel \"Freax\". This name came from joining up the English words \"free\" and \"freak\", and adding an X to the name because Unix has an X in its name. [simplewiki_3620_c002]",
+      "citations": [
+        "simplewiki_3620_c002"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 0.3333,
+      "timings_ms": {
+        "dense_ms": 15.05,
+        "bm25_ms": 8.97,
+        "retrieval_total_ms": 24.02,
+        "generation_ms": 24891.66,
+        "total_ms": 24915.68
+      }
+    },
+    {
+      "query_id": "g08",
+      "category": "factual",
+      "query": "What three guarantees cannot all be satisfied together in a large distributed database when network messages are lost?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_39657_c002"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_39657_c002",
+        "simplewiki_39657_c001",
+        "simplewiki_140934_c002",
+        "simplewiki_348501_c000",
+        "simplewiki_287549_c006"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "[simplewiki_39657_c002]",
+      "citations": [
+        "simplewiki_39657_c002"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 0.0,
+      "timings_ms": {
+        "dense_ms": 13.1,
+        "bm25_ms": 9.96,
+        "retrieval_total_ms": 23.06,
+        "generation_ms": 21261.26,
+        "total_ms": 21284.32
+      }
+    },
+    {
+      "query_id": "g09",
+      "category": "factual",
+      "query": "How are Java programs translated into low-level CPU commands and what basic operations exist in a processor instruction set?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_3925_c001"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_3925_c001",
+        "simplewiki_426295_c001",
+        "simplewiki_17376_c005",
+        "simplewiki_402868_c001",
+        "simplewiki_3925_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "Java programs are first optimized into bytecode. Then it is translated into machine language when it is used. The basic operations that exist in a processor instruction set include: Arithmetical operations (addition, subtraction, multiplication, division), logical operations (conjunction, disjunction, negation), operations acting on single bits (shifting bits to the left or right), operations acting on memory (copying a value from one register to another), operations that compare two values (bigger than, smaller than, equal), operations that combine other operations (add, compare, and copy if equal to some value, jump to some address), and operations that act on program flow (jump to some address). [simplewiki_426295_c001] [simplewiki_3925_c001]",
+      "citations": [
+        "simplewiki_426295_c001",
+        "simplewiki_3925_c001"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 15.09,
+        "bm25_ms": 11.01,
+        "retrieval_total_ms": 26.1,
+        "generation_ms": 28742.91,
+        "total_ms": 28769.01
+      }
+    },
+    {
+      "query_id": "g10",
+      "category": "factual",
+      "query": "Who created the Pascal programming language in 1970 and how do procedures differ from functions in Pascal?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_33791_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_33791_c000",
+        "simplewiki_363050_c000",
+        "simplewiki_527348_c000",
+        "simplewiki_368829_c003",
+        "simplewiki_368829_c004"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "[Niklaus Wirth] created the Pascal programming language in 1970. In Pascal, procedures and functions differ in that a function returns a value, whereas a procedure does not. Procedures are used to perform actions without returning a value, while functions are used to perform actions and return a value. [simplewiki_33791_c000]",
+      "citations": [
+        "simplewiki_33791_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 56.47,
+        "bm25_ms": 10.86,
+        "retrieval_total_ms": 67.33,
+        "generation_ms": 33720.93,
+        "total_ms": 33788.26
+      }
+    },
+    {
+      "query_id": "g11",
+      "category": "factual",
+      "query": "How do websites use small browser text files to remember shopping carts and automatic login?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_66923_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_66923_c000",
+        "simplewiki_912_c000",
+        "simplewiki_101295_c000",
+        "simplewiki_83391_c000",
+        "simplewiki_66923_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "Websites use HTTP cookies, small text files stored in the browser, to remember shopping carts and automatic login. When a user visits a website, the website can send a cookie to the user's browser. If the user allows cookies, the cookie is stored on the user's computer. When the user returns to the website, the browser sends the cookie back to the website. The website can then use this information to remember the user's previous activity, such as what items are in their shopping cart or if they have previously logged in automatically. [simplewiki_66923_c000]",
+      "citations": [
+        "simplewiki_66923_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 11.07,
+        "bm25_ms": 9.47,
+        "retrieval_total_ms": 20.54,
+        "generation_ms": 23753.92,
+        "total_ms": 23774.46
+      }
+    },
+    {
+      "query_id": "g12",
+      "category": "factual",
+      "query": "How do public and private keys work in asymmetric RSA encryption?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_29060_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_29060_c000",
+        "simplewiki_136867_c000",
+        "simplewiki_137129_c001",
+        "simplewiki_139444_c000",
+        "simplewiki_50090_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "In asymmetric RSA encryption, public and private keys work as follows: Each user has a pair of cryptographic keys - a public key and a private key. The private key is kept secret by the user, while the public key can be widely distributed and used by other users. Incoming messages are encrypted with the recipient's public key and can only be decrypted with their corresponding private key. The keys are related mathematically, but the user's private key cannot be easily obtained from the public key. This method ensures that only the intended recipient can decrypt the message, maintaining its confidentiality. [simplewiki_136867_c000]",
+      "citations": [
+        "simplewiki_136867_c000"
+      ],
+      "cited_relevant": false,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 10.32,
+        "bm25_ms": 6.46,
+        "retrieval_total_ms": 16.78,
+        "generation_ms": 27070.64,
+        "total_ms": 27087.42
+      }
+    },
+    {
+      "query_id": "g13",
+      "category": "factual",
+      "query": "How can you find the greatest common divisor of two positive integers using modular arithmetic?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_21987_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_21987_c000",
+        "simplewiki_50075_c000",
+        "simplewiki_338243_c000",
+        "simplewiki_300967_c000",
+        "simplewiki_338243_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "The Euclidean algorithm can be used to find the greatest common divisor of two positive integers using modular arithmetic. This is described in the pseudocode provided in [simplewiki_21987_c000]. The algorithm uses modular arithmetic to find the greatest common divisor by repeatedly applying the operation of taking the remainder of one number divided by the other.",
+      "citations": [
+        "simplewiki_21987_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 81.2,
+        "bm25_ms": 13.23,
+        "retrieval_total_ms": 94.43,
+        "generation_ms": 19490.96,
+        "total_ms": 19585.39
+      }
+    },
+    {
+      "query_id": "g14",
+      "category": "factual",
+      "query": "How could an unprivileged program crash an original Intel Pentium processor due to a hardware flaw?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_321105_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_321105_c000",
+        "simplewiki_455378_c000",
+        "simplewiki_187863_c000",
+        "simplewiki_139433_c001",
+        "simplewiki_382244_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "[simplewiki_321105_c000] An unprivileged program could crash an original Intel Pentium processor due to a hardware flaw by running specific machine instructions, such as \"lock cmpxchg8b eax\" in assembly language, which is represented in hexadecimal as F00FC7C8. This instruction allows a malicious program to crash the computer by causing the processor to enter an infinite loop, leading to a system crash.",
+      "citations": [
+        "simplewiki_321105_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 14.75,
+        "bm25_ms": 20.02,
+        "retrieval_total_ms": 34.77,
+        "generation_ms": 20085.61,
+        "total_ms": 20120.38
+      }
+    },
+    {
+      "query_id": "g15",
+      "category": "factual",
+      "query": "How do newer block-scoped variable declarations in JavaScript differ from older ES5 function-scoped variables?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_20871_c002"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_20871_c002",
+        "simplewiki_142930_c001",
+        "simplewiki_20871_c003",
+        "simplewiki_20871_c001",
+        "simplewiki_142930_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": false,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 0.0,
+      "timings_ms": {
+        "dense_ms": 16.2,
+        "bm25_ms": 9.93,
+        "retrieval_total_ms": 26.13,
+        "generation_ms": 37842.17,
+        "total_ms": 37868.3
+      }
+    },
+    {
+      "query_id": "g16",
+      "category": "factual",
+      "query": "How do you manually allocate and free memory in C++ and what is preferred in modern high-level C++ code?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_7535_c002"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_7535_c002",
+        "simplewiki_7535_c000",
+        "simplewiki_410183_c000",
+        "simplewiki_402867_c000",
+        "simplewiki_7535_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "In C++, manual memory allocation and deallocation is done using the keywords new and delete. To manually allocate memory, you use the new operator followed by the type of memory you want to allocate, like `int* ptr = new int;`. To manually free the allocated memory, you use the delete operator followed by the pointer, like `delete ptr;` [simplewiki_7535_c002].\n\nIn modern high-level C++ code, using new and delete for manual memory management is no longer preferred. Rather, containers such as std::vector are used, which are implemented with new and delete at a low level but are easier to use and manage. Containers automatically handle memory allocation and deallocation, reducing the risk of memory leaks and making the code more robust and maintainable [simplewiki_7535_c000].",
+      "citations": [
+        "simplewiki_7535_c002",
+        "simplewiki_7535_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 12.91,
+        "bm25_ms": 11.7,
+        "retrieval_total_ms": 24.61,
+        "generation_ms": 44206.5,
+        "total_ms": 44231.11
+      }
+    },
+    {
+      "query_id": "g17",
+      "category": "factual",
+      "query": "What system acts like the Internet's telephone book to turn a website host name into an IP address?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_164363_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_164363_c000",
+        "simplewiki_136323_c000",
+        "simplewiki_2024_c001",
+        "simplewiki_531869_c000",
+        "simplewiki_136858_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "The Domain Name System (DNS) acts like the Internet's telephone book to turn a website host name into an IP address. [simplewiki_164363_c000]",
+      "citations": [
+        "simplewiki_164363_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 11.7,
+        "bm25_ms": 16.12,
+        "retrieval_total_ms": 27.82,
+        "generation_ms": 17399.8,
+        "total_ms": 17427.62
+      }
+    },
+    {
+      "query_id": "g18",
+      "category": "factual",
+      "query": "How do variable-width character encodings store Unicode code points and why is ASCII text also valid UTF-8?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_64846_c002",
+        "simplewiki_64846_c003"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_64846_c003",
+        "simplewiki_271497_c000",
+        "simplewiki_64846_c002",
+        "simplewiki_64846_c000",
+        "simplewiki_99038_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 2,
+      "answer": "Unable to provide a verified answer: the model response did not satisfy the citation contract after retry. Please inspect the retrieved chunks directly.",
+      "citations": [],
+      "cited_relevant": false,
+      "contract_valid": false,
+      "contract_status": "fallback_uncertain",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 0.0,
+      "timings_ms": {
+        "dense_ms": 11.27,
+        "bm25_ms": 10.37,
+        "retrieval_total_ms": 21.64,
+        "generation_ms": 38413.86,
+        "total_ms": 38435.5
+      }
+    },
+    {
+      "query_id": "g19",
+      "category": "factual",
+      "query": "How does a device without an IP address request one automatically on a network, and how do unicast and multicast differ?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_2024_c002"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_2024_c002",
+        "simplewiki_2024_c000",
+        "simplewiki_2024_c005",
+        "simplewiki_443229_c000",
+        "simplewiki_17473_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": false,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 0.0,
+      "timings_ms": {
+        "dense_ms": 13.33,
+        "bm25_ms": 10.15,
+        "retrieval_total_ms": 23.48,
+        "generation_ms": 21186.67,
+        "total_ms": 21210.15
+      }
+    },
+    {
+      "query_id": "g20",
+      "category": "factual",
+      "query": "What are the main components of a Turing machine and how does it decide whether a word belongs to a formal language?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_29010_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_29010_c000",
+        "simplewiki_51852_c000",
+        "simplewiki_52081_c000",
+        "simplewiki_22078_c000",
+        "simplewiki_183620_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 1,
+      "answer": "A Turing machine consists of a set of states, an infinite tape with storage cells, a read/write device, and a transition function. The tape is defined by a working-alphabet, and the machine starts with a word from the working-alphabet on the tape. The machine reads the first character on the tape, based on the current state, it can overwrite the character with a new one, move the read/write device one cell to the left or right, or change the current state. A Turing machine decides whether a word belongs to a formal language by reaching either the Accept or Reject state, depending on the input word. If only one of these states is reached, the machine is said to semi-decide the language. [simplewiki_29010_c000]",
+      "citations": [
+        "simplewiki_29010_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 13.36,
+        "bm25_ms": 11.45,
+        "retrieval_total_ms": 24.81,
+        "generation_ms": 26766.99,
+        "total_ms": 26791.8
+      }
+    },
+    {
+      "query_id": "g21",
+      "category": "multi_chunk",
+      "query": "How do TCP and UDP differ in how they deliver packets and handle reliability?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_151618_c000",
+        "simplewiki_152514_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_188224_c001",
+        "simplewiki_17473_c000",
+        "simplewiki_17473_c003",
+        "simplewiki_188224_c000",
+        "simplewiki_151618_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": false,
+      "relevant_found_count": 1,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": false,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 0.0,
+      "timings_ms": {
+        "dense_ms": 12.28,
+        "bm25_ms": 9.03,
+        "retrieval_total_ms": 21.31,
+        "generation_ms": 21024.35,
+        "total_ms": 21045.66
+      }
+    },
+    {
+      "query_id": "g22",
+      "category": "multi_chunk",
+      "query": "What is the main difference between a compiler and an interpreter when running source code?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_3742_c000",
+        "simplewiki_71502_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_3742_c000",
+        "simplewiki_90393_c000",
+        "simplewiki_44678_c000",
+        "simplewiki_6362_c001",
+        "simplewiki_3742_c002"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": false,
+      "relevant_found_count": 1,
+      "answer": "The main difference between a compiler and an interpreter when running source code is that a compiler translates the source code into machine code before execution, which makes the program run faster but requires a compilation step. An interpreter, on the other hand, runs the source code directly without prior compilation, which makes it slower but allows for immediate execution and changes without recompiling. [simplewiki_44678_c000] [simplewiki_3742_c000]",
+      "citations": [
+        "simplewiki_44678_c000",
+        "simplewiki_3742_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 12.96,
+        "bm25_ms": 10.79,
+        "retrieval_total_ms": 23.75,
+        "generation_ms": 24974.03,
+        "total_ms": 24997.78
+      }
+    },
+    {
+      "query_id": "g23",
+      "category": "multi_chunk",
+      "query": "Inside a compiler, what are the roles of a lexical analyzer, a linker, and an optimizer?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_3742_c001",
+        "simplewiki_3742_c002",
+        "simplewiki_3742_c003"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_3742_c001",
+        "simplewiki_3742_c002",
+        "simplewiki_3742_c000",
+        "simplewiki_3742_c003",
+        "simplewiki_410183_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 3,
+      "answer": "[simplewiki_3742_c000] describes the roles of a lexical analyzer as reading a page of instruction text and splitting it into words and sentences, marking the type for each word, and outputting a list of tokens. \n\n[simplewiki_3742_c001] states that a parser reads the output of the lexical analyzer, verifies the syntax of the language, and generates errors and warnings if the input program is syntactically incorrect or has a type error. \n\n[simplewiki_3742_c003] mentions that an optimizer rearranges the tree structure so the target language is optimized, including simplifying calculations and breaking long instructions into smaller ones. \n\nA linker is not mentioned in the provided context. Therefore, Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [
+        "simplewiki_3742_c000",
+        "simplewiki_3742_c001",
+        "simplewiki_3742_c003"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 16.62,
+        "bm25_ms": 10.44,
+        "retrieval_total_ms": 27.06,
+        "generation_ms": 29234.61,
+        "total_ms": 29261.67
+      }
+    },
+    {
+      "query_id": "g24",
+      "category": "multi_chunk",
+      "query": "How do DNS and IP addresses work together so a computer can reach a server by its host name?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_164363_c000",
+        "simplewiki_164363_c001",
+        "simplewiki_2024_c000"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_164363_c000",
+        "simplewiki_136323_c000",
+        "simplewiki_533434_c000",
+        "simplewiki_164363_c001",
+        "simplewiki_26766_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": false,
+      "relevant_found_count": 2,
+      "answer": "DNS and IP addresses work together by using DNS to convert a computer's host name into an IP address. When a computer needs to communicate with a server, it uses the DNS system to find the IP address of the server. The DNS system is defined by Request for Comments (RFC) documents, such as RFC 1034 and RFC 1035. For example, if a computer needs to connect to a server named Server1, it sends a DNS query to the DNS server asking for the IP address of Server1. The DNS server then sends a DNS reply containing Server1's IP address. With the IP address, the computer can now send an IP packet to Server1 to establish the connection. [simplewiki_164363_c000]",
+      "citations": [
+        "simplewiki_164363_c000"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 13.89,
+        "bm25_ms": 11.59,
+        "retrieval_total_ms": 25.48,
+        "generation_ms": 17587.59,
+        "total_ms": 17613.07
+      }
+    },
+    {
+      "query_id": "g25",
+      "category": "multi_chunk",
+      "query": "How are transactions committed or rolled back in a database, and how does the CAP theorem differ from ACID?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_39657_c001",
+        "simplewiki_39657_c002"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_39657_c001",
+        "simplewiki_66239_c000",
+        "simplewiki_66238_c000",
+        "simplewiki_39657_c002",
+        "simplewiki_39657_c000"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 2,
+      "answer": "Transactions in a database are committed when all steps are successful and made permanent. They can be rolled back if something goes wrong, undoing all steps. The CAP theorem differs from ACID as it suggests that any distributed data store can provide only two of the three guarantees: Consistency, Availability, or Partition tolerance, but not all three simultaneously. [simplewiki_66238_c000] outlines the ACID principles, which guarantee Atomicity, Consistency, Isolation, and Durability.",
+      "citations": [
+        "simplewiki_66238_c000"
+      ],
+      "cited_relevant": false,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 13.63,
+        "bm25_ms": 10.9,
+        "retrieval_total_ms": 24.53,
+        "generation_ms": 36020.42,
+        "total_ms": 36044.95
+      }
+    },
+    {
+      "query_id": "g26",
+      "category": "multi_chunk",
+      "query": "How does asymmetric RSA encryption work, and which Internet protocols use it to protect data?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_29060_c000",
+        "simplewiki_18988_c002"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_29060_c000",
+        "simplewiki_50090_c000",
+        "simplewiki_18988_c002",
+        "simplewiki_141298_c000",
+        "simplewiki_5777_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 2,
+      "answer": "Asymmetric RSA encryption works with two different keys: a public key for encryption and a private key for decryption. The public key can be shared with anyone, while the private key must be kept secret. RSA encryption is used in several Internet protocols to protect data, including Secure Shell (SSH), Transport Layer Security (TLS), and IPsec. [simplewiki_18988_c002]",
+      "citations": [
+        "simplewiki_18988_c002"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 1,
+      "keyword_coverage": 0.6667,
+      "timings_ms": {
+        "dense_ms": 12.5,
+        "bm25_ms": 8.94,
+        "retrieval_total_ms": 21.44,
+        "generation_ms": 27420.63,
+        "total_ms": 27442.07
+      }
+    },
+    {
+      "query_id": "g27",
+      "category": "multi_chunk",
+      "query": "How does Unicode use UTF-8 to stay compatible with ASCII while supporting different writing systems?",
+      "should_refuse": false,
+      "relevant_chunk_ids": [
+        "simplewiki_64846_c000",
+        "simplewiki_64846_c002",
+        "simplewiki_64846_c003"
+      ],
+      "retrieved_chunk_ids": [
+        "simplewiki_64846_c000",
+        "simplewiki_64846_c002",
+        "simplewiki_64846_c003",
+        "simplewiki_271497_c000",
+        "simplewiki_64846_c001"
+      ],
+      "recall_at_5_any": true,
+      "recall_at_5_all": true,
+      "relevant_found_count": 3,
+      "answer": "[chunk_id] Unicode uses UTF-8 to stay compatible with ASCII while supporting different writing systems because it is designed to maximize compatibility with ASCII. Specifically, [simplewiki_64846_c002] states that \"UTF-8, uses one to four bytes for each code point, maximizes compatibility with ASCII\". This means that the first 128 Unicode code points, which represent the ASCII characters, are encoded using only one byte in UTF-8. Therefore, any ASCII text, which is a subset of the Unicode character set, is also a valid UTF-8 text. This ensures that ASCII text remains compatible with UTF-8, while still allowing for the representation of a vast array of characters from various writing systems that require more than one byte for encoding.",
+      "citations": [
+        "simplewiki_64846_c002"
+      ],
+      "cited_relevant": true,
+      "contract_valid": true,
+      "contract_status": "answered",
+      "is_refusal": false,
+      "refusal_correct": null,
+      "retries_used": 0,
+      "keyword_coverage": 1.0,
+      "timings_ms": {
+        "dense_ms": 12.89,
+        "bm25_ms": 8.0,
+        "retrieval_total_ms": 20.89,
+        "generation_ms": 29126.3,
+        "total_ms": 29147.19
+      }
+    },
+    {
+      "query_id": "g28",
+      "category": "negative",
+      "query": "What are the ingredients and cooking steps for traditional Ukrainian borscht?",
+      "should_refuse": true,
+      "relevant_chunk_ids": [],
+      "retrieved_chunk_ids": [
+        "simplewiki_264968_c014",
+        "simplewiki_42001_c000",
+        "simplewiki_170677_c000",
+        "simplewiki_26365_c002",
+        "simplewiki_387944_c003"
+      ],
+      "recall_at_5_any": null,
+      "recall_at_5_all": null,
+      "relevant_found_count": 0,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": null,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": true,
+      "retries_used": 0,
+      "keyword_coverage": null,
+      "timings_ms": {
+        "dense_ms": 12.75,
+        "bm25_ms": 7.34,
+        "retrieval_total_ms": 20.09,
+        "generation_ms": 22710.49,
+        "total_ms": 22730.58
+      }
+    },
+    {
+      "query_id": "g29",
+      "category": "negative",
+      "query": "Who won the 2026 UEFA Champions League final and what was the final score?",
+      "should_refuse": true,
+      "relevant_chunk_ids": [],
+      "retrieved_chunk_ids": [
+        "simplewiki_378196_c003",
+        "simplewiki_415282_c001",
+        "simplewiki_77552_c000",
+        "simplewiki_3427_c008",
+        "simplewiki_340749_c000"
+      ],
+      "recall_at_5_any": null,
+      "recall_at_5_all": null,
+      "relevant_found_count": 0,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": null,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": true,
+      "retries_used": 0,
+      "keyword_coverage": null,
+      "timings_ms": {
+        "dense_ms": 14.23,
+        "bm25_ms": 8.53,
+        "retrieval_total_ms": 22.76,
+        "generation_ms": 15193.35,
+        "total_ms": 15216.11
+      }
+    },
+    {
+      "query_id": "g30",
+      "category": "negative",
+      "query": "How does photosynthesis turn sunlight into glucose inside plant leaves?",
+      "should_refuse": true,
+      "relevant_chunk_ids": [],
+      "retrieved_chunk_ids": [
+        "simplewiki_401515_c000",
+        "simplewiki_110_c002",
+        "simplewiki_223927_c000",
+        "simplewiki_17368_c000",
+        "simplewiki_3925_c001"
+      ],
+      "recall_at_5_any": null,
+      "recall_at_5_all": null,
+      "relevant_found_count": 0,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": null,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": true,
+      "retries_used": 0,
+      "keyword_coverage": null,
+      "timings_ms": {
+        "dense_ms": 13.16,
+        "bm25_ms": 6.81,
+        "retrieval_total_ms": 19.97,
+        "generation_ms": 20763.0,
+        "total_ms": 20782.97
+      }
+    },
+    {
+      "query_id": "g31",
+      "category": "negative",
+      "query": "What is the recipe and baking temperature for a classic French croissant?",
+      "should_refuse": true,
+      "relevant_chunk_ids": [],
+      "retrieved_chunk_ids": [
+        "simplewiki_33942_c000",
+        "simplewiki_170677_c000",
+        "simplewiki_25701_c000",
+        "simplewiki_37806_c000",
+        "simplewiki_568384_c000"
+      ],
+      "recall_at_5_any": null,
+      "recall_at_5_all": null,
+      "relevant_found_count": 0,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": null,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": true,
+      "retries_used": 0,
+      "keyword_coverage": null,
+      "timings_ms": {
+        "dense_ms": 11.93,
+        "bm25_ms": 7.57,
+        "retrieval_total_ms": 19.5,
+        "generation_ms": 18238.11,
+        "total_ms": 18257.61
+      }
+    },
+    {
+      "query_id": "g32",
+      "category": "negative",
+      "query": "Which mountain is the tallest in the Andes range and how many meters high is it?",
+      "should_refuse": true,
+      "relevant_chunk_ids": [],
+      "retrieved_chunk_ids": [
+        "simplewiki_21987_c000",
+        "simplewiki_392913_c000",
+        "simplewiki_102696_c000",
+        "simplewiki_392913_c001",
+        "simplewiki_6799_c004"
+      ],
+      "recall_at_5_any": null,
+      "recall_at_5_all": null,
+      "relevant_found_count": 0,
+      "answer": "Insufficient context: the provided corpus chunks do not contain information to answer this question.",
+      "citations": [],
+      "cited_relevant": null,
+      "contract_valid": true,
+      "contract_status": "refusal",
+      "is_refusal": true,
+      "refusal_correct": true,
+      "retries_used": 0,
+      "keyword_coverage": null,
+      "timings_ms": {
+        "dense_ms": 13.16,
+        "bm25_ms": 10.42,
+        "retrieval_total_ms": 23.58,
+        "generation_ms": 18115.07,
+        "total_ms": 18138.65
+      }
+    }
+  ]
+}
